@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mosaicer Mosaics</title>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1EFCMZ1JX6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1EFCMZ1JX6');
+  </script>
+
+  <style>
+      * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+      }
+
+      a {
+          color: #4A9EFF;
+          text-decoration: none;
+      }
+
+      a:visited {
+          color: #B794F6;
+      }
+
+      a:hover {
+          text-decoration: underline;
+      }
+
+      body {
+          font-family: Verdana, sans-serif;
+          background-color: #333;
+          color: #ffffff;
+          line-height: 1.6;
+      }
+
+      .container {
+          max-width: 1000px;
+          margin: 0 auto;
+          padding: 20px;
+      }
+
+      header {
+          text-align: center;
+          margin-bottom: 40px;
+      }
+
+      h1 {
+          font-size: 2.5em;
+          margin-bottom: 20px;
+      }
+
+      .intro {
+          font-size: 0.9em;
+          max-width: 1000px;
+          margin: 0 auto;
+          padding: 0 20px;
+          text-align: left;
+      }
+
+      .gallery {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 30px;
+          margin-top: 40px;
+      }
+
+      .mosaic-card {
+          background-color: #000000;
+          border-radius: 8px;
+          overflow: hidden;
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .mosaic-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      }
+
+      .mosaic-title {
+          text-align: center;
+          padding: 15px;
+          font-weight: bold;
+          border-bottom: 1px solid #333;
+      }
+
+      .mosaic-content {
+          display: flex;
+          flex-direction: column;
+          padding: 20px;
+          gap: 20px;
+      }
+
+      .mosaic-image {
+          text-align: center;
+      }
+
+      .mosaic-image img {
+          max-width: 100%;
+          height: auto;
+          border: 3px solid #333;
+          border-radius: 4px;
+      }
+
+      .mosaic-description {
+          font-size: 0.9em;
+          line-height: 1.8;
+          gap: 0.5rem;
+          display: flex;
+          flex-direction: column;
+      }
+
+      .back-link {
+          text-align: center;
+          margin-top: 60px;
+          padding: 20px;
+      }
+
+      .back-link a {
+          color: #ffffff;
+          text-decoration: none;
+          padding: 12px 30px;
+          background-color: #000000;
+          border-radius: 4px;
+          transition: background-color 0.3s ease;
+          display: inline-block;
+      }
+
+      .back-link a:hover {
+          background-color: #222222;
+      }
+
+      @media (min-width: 768px) {
+          .mosaic-content {
+              flex-direction: row;
+              align-items: flex-start;
+          }
+
+          .mosaic-image {
+              flex-shrink: 0;
+              width: 40%;
+          }
+
+          .mosaic-description {
+              flex: 1;
+          }
+      }
+
+      @media (max-width: 767px) {
+          h1 {
+              font-size: 2em;
+          }
+
+          .gallery {
+              grid-template-columns: 1fr;
+          }
+      }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Photo Mosaics</h1>
+    <p class="intro">
+      This is a page that contains photo mosaics that were created with my <a href="https://github.com/patorjk/mosaicer" target="_blank">Mosaicer</a> program.
+      Photo mosaics are images that are made up of other images. If you're interested in learning more on the subject,
+      I made a <a href="https://www.youtube.com/watch?v=Fk6DJC0C6jw" target="_blank">video</a> that goes in-depth on it.
+
+      For mosaics made with version 3.0 of Mosaicer, you can click on the <a href="https://www.flickr.com/photos/40423570@N07/albums/72177720326356525/" target="_blank">images</a> to see a larger version.
+
+      Sadly, I no longer have the original images for the mosaics made with version 2.0 of Mosaicer.
+    </p>
+  </header>
+
+  <div class="gallery">
+    <div class="mosaic-card">
+      <div class="mosaic-title">Master of Puppets</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <a href="https://www.flickr.com/photos/40423570@N07/54543496420/in/album-72177720326356535/" target="_blank"><img src="images/masterofpuppets.jpg" alt="Master of Puppets Mosaic" width="400" height="400"></a>
+        </div>
+        <div class="mosaic-description">
+          <p>This mosaic is made from other album covers. The dataset consisted of 80k different images. That allowed me to create a photo mosaic where every image in the picture is unique (for smaller dataset you have to let images repeat or the resulting mosaic won't look very good).</p>
+          <p>I've made a whole gallery of <a href="https://www.flickr.com/photos/40423570@N07/albums/72177720326356535/" target="_blank">Album Cover Photo Mosaics</a>, if you're interested in seeing more like this.</p>
+          <p><strong>Made with:</strong>: Mosaicer 3.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">VSauce</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <a href="https://www.flickr.com/photos/40423570@N07/54543495245/in/album-72177720326356525/" target="_blank"><img src="images/vsauce.jpg" alt="VSauce Mosaic" width="400" height="221"></a>
+        </div>
+        <div class="mosaic-description">
+          <p>This is a photo mosaic of a VSauce YouTube thumbnail made out of other VSauce YouTube thumbnails. Even though I only had a dataset of around 1000 images, I think this came out all right.</p>
+          <p><strong>Made with:</strong>: Mosaicer 3.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">Girl's Face</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <a href="https://www.flickr.com/photos/40423570@N07/54543315484/in/album-72177720326356525/" target="_blank"><img src="images/face.jpg" alt="Girl's Face Mosaic" width="400" height="267"></a>
+        </div>
+        <div class="mosaic-description">
+          <p>For some reason faces make great subjects for photo mosaics.</p>
+          <p><strong>Made with:</strong>: Mosaicer 3.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">Kurt Cobain</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/minikurt.png" alt="Kurt Cobain Mosaic" width="300" height="450">
+        </div>
+        <div class="mosaic-description">
+          <p>This is a mosaic I made of Kurt Cobain, who was the lead singer of the rock group Nirvana. I loved this band while I was in high school. I even taught myself some of their songs on guitar.</p>
+          <p>I don't listen to them as much these days, but every so often I'll put on Nevermind or Unplugged.</p>
+          <p>As an aside, I'm a huge rock music fan in general. I love all the grunge bands, nu metal bands, 80's metal bands (especially Ozzy, Metallica, and GnR), 70's, 60's, etc etc.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">Britney Spears</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/minibrit.png" alt="Britney Spears Mosaic" width="300" height="395">
+        </div>
+        <div class="mosaic-description">
+          <p>This is Britney Spears. In the late 90's and early 00's it seemed like she was everywhere.</p>
+          <p>I wasn't really into her music with the exception of "Gimme More", which I really liked.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">Eminem</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/minieminem.png" alt="Eminem Mosaic" width="410" height="300">
+        </div>
+        <div class="mosaic-description">
+          <p>This is a mosaic of Eminem. I was a pretty big fan back in the day. I haven't kept up with his new stuff though.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">Sarah Michelle Gellar</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/minisarah.png" alt="Sarah Michelle Gellar Mosaic" width="300" height="365">
+        </div>
+        <div class="mosaic-description">
+          <p>This one is of Sarah Michelle Gellar.</p>
+          <p>You probably can't see, but the background on this one came out really good. It's almost like the cd covers were made to curve with each other to make it.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">The Rock</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/minirock.png" alt="The Rock Mosaic" width="300" height="390">
+        </div>
+        <div class="mosaic-description">
+          <p>At some point during high school I started watching the WWF (now WWE), and that show was amazing back in the day. If you've ever been confused as to why people like the WWE, the YouTube video <a href="https://www.youtube.com/watch?v=VYvMOf3hsGA" target="_blank">Wrestling Isn't Wrestling</a> does a great job explaining the show to non-fans.</a></p>
+          <p>Anyway, the Rock was fantastic back in the day, which is why I made this mosaic of him.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">The Simpsons</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/minisimpsons.png" alt="The Simpsons Mosaic" width="300" height="300">
+        </div>
+        <div class="mosaic-description">
+          <p>I was a die-hard Simpsons fan back in the day.</p>
+          <p>This image took a few tries to get right. The eyes weren't showing up right. It's still not great, but it's good.</p>
+          <p>Also, as a fun aside, this image actually got featured in the German tech magazine PC Praxis.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">Darth Vader</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/minivader.png" alt="Darth Vader Mosaic" width="327" height="300">
+        </div>
+        <div class="mosaic-description">
+          <p>Everyone's favorite movie villain, Darth Vader.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">Scream</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/miniscream.png" alt="Scream Mosaic" width="300" height="386">
+        </div>
+        <div class="mosaic-description">
+          <p>A piece of art titled Scream. I did a mosaic of it because I liked all the colors and shapes that it has in it.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mosaic-card">
+      <div class="mosaic-title">Patrick Gillespie</div>
+      <div class="mosaic-content">
+        <div class="mosaic-image">
+          <img src="images/minipat.png" alt="Patrick Gillespie Mosaic" width="300" height="300">
+        </div>
+        <div class="mosaic-description">
+          <p>This one's of me, back when I was a teenager. I don't really know what to say for this image, other than I like the way it came out. If you could see up close you could see how the images curve into each other.</p>
+          <p><strong>Made with:</strong>: Mosaicer 2.0</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="back-link">
+    <a href="//patorjk.com/">Go Back to patorjk.com</a>
+  </div>
+</div>
+</body>
+</html>
